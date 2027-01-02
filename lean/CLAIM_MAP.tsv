@@ -1,0 +1,54 @@
+paper_label	section	title	status	lean_declaration	lean_file	notes
+Theorem 3.1 (n:distinct, 3-edge-colourable)	3	Distinct incident 3-lists on 3-edge-colourable multigraphs	PROVED	LocalListEdgeColouring.Paper.theorem_3_1_distinct_three_colorable	LocalListEdgeColouring/PartI_Distinct.lean	Unconditional; 0 sorry; 3 standard axioms
+Theorem 3.1 (n:distinct, bridgeless cubic)	3	Distinct incident 3-lists on bridgeless cubic multigraphs	PROVED_CONDITIONAL	LocalListEdgeColouring.Paper.theorem_3_1_distinct_bridgeless_cubic	LocalListEdgeColouring/PartI_DirectionsMain.lean	Conditional on Petersen's 1891 theorem supplied as explicit typed hypothesis hPetersen; 0 sorry; 3 standard axioms
+Lemma 3.2 (n:runs, path)	3	Retaining alternate requested choices on directed paths	PROVED	LocalListEdgeColouring.Paper.lemma_3_2_path_runs	LocalListEdgeColouring/Core.lean	Unconditional; 0 sorry; 3 standard axioms
+Lemma 3.2 (n:runs, cycle)	3	Retaining alternate requested choices on directed cycles	PROVED	LocalListEdgeColouring.Paper.lemma_3_2_cycle_runs	LocalListEdgeColouring/Core.lean	Unconditional; 0 sorry; 3 standard axioms
+Theorem 3.3 (n:union)	3	General k-colour union bound on incident lists	PROVED	LocalListEdgeColouring.Paper.theorem_3_3_union	LocalListEdgeColouring/PartI_Distinct.lean	Unconditional; 0 sorry; 3 standard axioms
+Theorem 4.1 (n:directions)	4	Oriented 2-factor directions criterion	PROVED	LocalListEdgeColouring.Paper.theorem_4_1_directions	LocalListEdgeColouring/PartI_DirectionsMain.lean	Unconditional; 0 sorry; 3 standard axioms
+Theorem 5.1 (n:support)	5	Support-component criterion off a perfect matching	NOT_FORMALIZED	-	-	Part I Section 5; not yet formalized in Lean
+Theorem 5.2 (n:local)	5	Local cycle criterion off a perfect matching	NOT_FORMALIZED	-	-	Part I Section 5; not yet formalized in Lean
+Theorem 8.1 (o:sep)	8	Separated chains of repeated lists	NOT_FORMALIZED	-	-	Part II Section 8; not yet formalized in Lean
+Theorem 8.2 (o:chains)	8	Chains of repeated lists without triples	NOT_FORMALIZED	-	-	Part II Section 8; not yet formalized in Lean
+Lemma 10.1 (o:unique)	10	Unique failing pattern of pairs on a directed cycle	PROVED	LocalListEdgeColouring.Paper.lemma_10_1_unique_failing_pattern	LocalListEdgeColouring/PartII_ChainsHelpers.lean	Unconditional; 0 sorry; 3 standard axioms
+Lemma 10.2	10	Forced arrow properties in a failing pattern	NOT_FORMALIZED	-	-	Part II Section 10; not yet formalized in Lean
+Theorem 12.1 (p:thm:model)	12	Two-colour choice systems	NOT_FORMALIZED	-	-	Part III Section 12; not yet formalized in Lean
+Theorem 13.1 (p:thm:walks)	13	Failures with regular mates	NOT_FORMALIZED	-	-	Part III Section 13; not yet formalized in Lean
+Theorem 14.1 (p:thm:paired)	14	Matching edges joining failures	NOT_FORMALIZED	-	-	Part III Section 14; not yet formalized in Lean
+Theorem 15.1 (s:thm:main)	15	Marked matching edges main theorem	NOT_FORMALIZED	-	-	Part IV Section 15; not yet formalized in Lean
+Theorem 15.2 (s:thm:placement)	15	Placement of equalities	NOT_FORMALIZED	-	-	Part IV Section 15; not yet formalized in Lean
+Theorem 16.1 (s:thm:noncrossing)	16	Noncrossing matching edges at failures	NOT_FORMALIZED	-	-	Part IV Section 16; not yet formalized in Lean
+Theorem 18.1 (s:thm:reduce)	18	Directed graph reduction on marked edges	NOT_FORMALIZED	-	-	Part IV Section 18; not yet formalized in Lean
+Theorem 20.1 (s:thm:twoany)	20	Two failures in arbitrary positions	NOT_FORMALIZED	-	-	Part IV Section 20; not yet formalized in Lean
+Corollary 21.2 (s:cor:smallparts)	21	Small parts when a marked edge joins failures	NOT_FORMALIZED	-	-	Part IV Section 21; not yet formalized in Lean
+Corollary 22.1 (s:cor:count-nine)	22	Counting marked edges	NOT_FORMALIZED	-	-	Part IV Section 22; not yet formalized in Lean
+Theorem 24.1 (s:thm:girth)	24	Girth bound cutting gaps between marked edges	NOT_FORMALIZED	-	-	Part IV Section 24; not yet formalized in Lean
+Theorem 25.1 (s:thm:direct)	25	Ordering direct gaps	NOT_FORMALIZED	-	-	Part IV Section 25; not yet formalized in Lean
+Theorem 26.1 (s:thm:sole)	26	Single direct gap within a strong component	NOT_FORMALIZED	-	-	Part IV Section 26; not yet formalized in Lean
+Theorem 30.1 (t:thm:main)	30	Ordered matching contacts main theorem	NOT_FORMALIZED	-	-	Part V Section 30; not yet formalized in Lean
+Theorem 30.2 (t:thm:order)	30	Ordered matching contacts order criterion	NOT_FORMALIZED	-	-	Part V Section 30; not yet formalized in Lean
+Theorem 34.1 (t:thm:ring)	34	Four-port ring of circuits	NOT_FORMALIZED	-	-	Part V Section 34; not yet formalized in Lean
+Theorem 35.1 (x:thm:main)	35	Separated contacts on paths and even cycles	NOT_FORMALIZED	-	-	Part VI Section 35; not yet formalized in Lean
+Theorem 35.2 (x:thm:ports)	35	Separated contacts port problem	NOT_FORMALIZED	-	-	Part VI Section 35; not yet formalized in Lean
+Theorem 41.1 (y:thm:main)	41	Consecutive contacts along a path decomposition	NOT_FORMALIZED	-	-	Part VII Section 41; not yet formalized in Lean
+Theorem 41.2 (y:thm:ports)	41	Consecutive contacts port problem	NOT_FORMALIZED	-	-	Part VII Section 41; not yet formalized in Lean
+Corollary 41.3 (y:cor:cycles)	41	Consecutive contacts on accessible cycles	NOT_FORMALIZED	-	-	Part VII Section 41; not yet formalized in Lean
+Proposition 45.1 (y:prop:two-circuits)	45	Opening two circuits	NOT_FORMALIZED	-	-	Part VII Section 45; not yet formalized in Lean
+Proposition 47.1 (z:prop:requests)	47	Exact parity test for prescribed requests on paths and even cycles	PROVED	LocalListEdgeColouring.Paper.proposition_47_1_requests	LocalListEdgeColouring/PartVIII_Third.lean	Unconditional exact iff; 0 sorry; 3 standard axioms
+Corollary 47.2 (z:cor:slots)	47	Four-colour contact-component colouring without bad ends	PROVED	LocalListEdgeColouring.Paper.corollary_47_2_slots	LocalListEdgeColouring/PartVIII_Third.lean	Unconditional; 0 sorry; 3 standard axioms
+Proposition 48.1 (z:prop:twelve, path)	48	12-vertex triangle threshold forcing and attaining 1 bad end (Hamilton path)	PROVED	LocalListEdgeColouring.Paper.proposition_48_1_twelve_path	LocalListEdgeColouring/PartVIII_Sharp.lean	Unconditional; 0 sorry; 3 standard axioms
+Proposition 48.1 (z:prop:twelve, cycle)	48	12-vertex triangle threshold forcing and attaining 1 bad end (cubic Hamilton cycle)	PROVED	LocalListEdgeColouring.Paper.proposition_48_1_twelve_cycle	LocalListEdgeColouring/PartVIII_Sharp.lean	Unconditional; 0 sorry; 3 standard axioms
+Theorem 49.1 (z:thm:third, single theta)	49	Single admissible colour theta bad-edge localization	PROVED	LocalListEdgeColouring.Paper.theorem_49_1_third_theta	LocalListEdgeColouring/PartVIII_Third.lean	Unconditional; 0 sorry; 3 standard axioms
+Theorem 49.1 (z:thm:third, simultaneous)	49	Sharp simultaneous one-third bounds for bad edges and bad ends	PROVED	LocalListEdgeColouring.Paper.theorem_49_1_third_bounds	LocalListEdgeColouring/PartVIII_Third.lean	Unconditional; 0 sorry; 3 standard axioms
+Corollary 49.2 (z:cor:smaller)	49	Smaller-family one-third bound	PROVED	LocalListEdgeColouring.Paper.corollary_49_2_smaller	LocalListEdgeColouring/PartVIII_Third.lean	Unconditional; 0 sorry; 3 standard axioms
+Proposition 49.3 (z:prop:dense, cycle)	49	Sharp 9k-vertex cubic Hamilton cycle family attaining k bad ends and k/2 bad edges	PROVED	LocalListEdgeColouring.Paper.proposition_49_3_dense_cycle	LocalListEdgeColouring/PartVIII_Dense.lean	Unconditional for all positive even k; 0 sorry; 3 standard axioms
+Proposition 49.3 (z:prop:dense, path)	49	Sharp (9k+2)-vertex Hamilton path family attaining k bad ends and k/2 bad edges	PROVED	LocalListEdgeColouring.Paper.proposition_49_3_dense_path	LocalListEdgeColouring/PartVIII_DensePath.lean	Unconditional for all positive even k; 0 sorry; 3 standard axioms
+Theorem A.1 (u:thm:main)	A	Elementary word method for separated port problems	NOT_FORMALIZED	-	-	Appendix A; not yet formalized in Lean
+Corollary A.2 (u:cor:cycles)	A	Word method cycles corollary	NOT_FORMALIZED	-	-	Appendix A; not yet formalized in Lean
+Theorem A.3 (u:thm:mix)	A	Word method mixed pair transmissions	NOT_FORMALIZED	-	-	Appendix A; not yet formalized in Lean
+Theorem A.4 (u:thm:D)	A	Word method D-system	NOT_FORMALIZED	-	-	Appendix A; not yet formalized in Lean
+Theorem A.7 (u:thm:circuitlinks)	A	Word method circuit links	NOT_FORMALIZED	-	-	Appendix A; not yet formalized in Lean
+Corollary A.8 (u:cor:circuitlinks)	A	Word method circuit links corollary	NOT_FORMALIZED	-	-	Appendix A; not yet formalized in Lean
+Theorem B.1 (v:thm:main)	B	Simultaneous choices on detached circuits	NOT_FORMALIZED	-	-	Appendix B; not yet formalized in Lean
+Theorem B.2 (v:thm:ports)	B	Detached circuits port problem	NOT_FORMALIZED	-	-	Appendix B; not yet formalized in Lean
+Proposition B.7 (v:prop:two)	B	Two detached circuits proposition	NOT_FORMALIZED	-	-	Appendix B; not yet formalized in Lean
+Theorem B.8 (v:thm:returns)	B	Return permutations on detached circuits	NOT_FORMALIZED	-	-	Appendix B; not yet formalized in Lean

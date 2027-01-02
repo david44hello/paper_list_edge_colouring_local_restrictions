@@ -1,0 +1,28 @@
+{
+  "challenge_module": "LocalListEdgeColouringChallenge",
+  "solution_module": "LocalListEdgeColouring.Statements",
+  "theorem_names": [
+    "LocalListEdgeColouring.Paper.theorem_3_1_distinct_three_colorable",
+    "LocalListEdgeColouring.Paper.theorem_3_1_distinct_bridgeless_cubic",
+    "LocalListEdgeColouring.Paper.lemma_3_2_path_runs",
+    "LocalListEdgeColouring.Paper.lemma_3_2_cycle_runs",
+    "LocalListEdgeColouring.Paper.theorem_3_3_union",
+    "LocalListEdgeColouring.Paper.theorem_4_1_directions",
+    "LocalListEdgeColouring.Paper.lemma_10_1_unique_failing_pattern",
+    "LocalListEdgeColouring.Paper.proposition_47_1_requests",
+    "LocalListEdgeColouring.Paper.corollary_47_2_slots",
+    "LocalListEdgeColouring.Paper.proposition_48_1_twelve_path",
+    "LocalListEdgeColouring.Paper.proposition_48_1_twelve_cycle",
+    "LocalListEdgeColouring.Paper.theorem_49_1_third_theta",
+    "LocalListEdgeColouring.Paper.theorem_49_1_third_bounds",
+    "LocalListEdgeColouring.Paper.corollary_49_2_smaller",
+    "LocalListEdgeColouring.Paper.proposition_49_3_dense_cycle",
+    "LocalListEdgeColouring.Paper.proposition_49_3_dense_path"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
